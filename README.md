@@ -20,7 +20,7 @@ A script goes in, a finished episode comes out: voice-over, visuals, edit and su
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meguvercin/meguvercin/main/assets/stadium-night.webp"><img src="https://raw.githubusercontent.com/meguvercin/meguvercin/main/assets/stadium-day.webp" width="100%" alt="The roof: a small stadium with a match in progress under floodlights."></picture>
 
-A football chairman simulator for mobile, made with a friend in Unity and C#. You take over a club in debt, grow a city around it, work the transfer market and deal with whatever lands on your phone. Matches are simulated, but the penalties and free kicks are yours to play.
+A football chairman simulator for mobile, made with a friend in Unity and C#. You take over a club in debt, grow a city around it, work the transfer market and deal with whatever lands on your phone. Matches are simulated, and a growing set of mini-games puts the key moments in your hands.
 
 **Find me:** [meguvercin.com](https://meguvercin.com) or [LinkedIn](https://linkedin.com/in/meguvercin)
 
