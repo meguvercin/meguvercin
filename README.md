@@ -22,14 +22,6 @@ A script goes in, a finished episode comes out: voice-over, visuals, edit and su
 
 A football management game for mobile, made with a friend in Unity and C#. You build the club's village, play your matches live and work the transfer market.
 
-### Code you can open
-
-| | |
-|---|---|
-| [**n11 order system**](https://github.com/meguvercin/n11-bitirme-projesi) | An e-commerce back end in Java: eight Spring Boot services, order events over RabbitMQ, a Redis cache and a database per service. |
-| [**Student system**](https://github.com/meguvercin/Student-Automation-System) | A .NET 9 API with roles, grades, attendance and GPA reports. |
-| [**Mobile UI tests**](https://github.com/meguvercin/Testinium-Cucumber-Project) | Login, search, favourites and cart scenarios in Java with Cucumber and Allure reports. |
-
 **Find me:** [meguvercin.com](https://meguvercin.com) or [LinkedIn](https://linkedin.com/in/meguvercin)
 
 <sub>Modelled and rendered for this page. Yes, there is a cat on the server rack. © Mehmet Emin Güvercin</sub>
