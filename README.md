@@ -2,7 +2,7 @@
 
 **Backend engineer in Istanbul.** I build the services that keep ERP, SAP and e-invoicing systems in sync. In the evenings I build a football game and a video pipeline.
 
-I am looking for a backend or AI engineering role, available from January 2027.
+I am looking for a backend or AI engineering role in Istanbul.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meguvercin/meguvercin/main/assets/building-night.webp"><img src="https://raw.githubusercontent.com/meguvercin/meguvercin/main/assets/building-day.webp" width="100%" alt="A cutaway model of a building in Istanbul. A server room in the basement, business systems on the ground floor, a video studio above, and a football stadium on the roof whose floodlights switch on when power rises from the servers. Galata Tower stands on the left, a ferry on the Bosphorus on the right."></picture>
 
